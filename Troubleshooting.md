@@ -1,4 +1,4 @@
-If you're having problems making *nim-csfml* work, the most likely cause is incorrectly installed dependencies. The message such as `could not load: libcsfml-graphics.so` does not necessarily mean that the library was not found; maybe CSFML just doesn't work. So first make sure that you can run the following C program:
+If you're having problems making *nim-csfml* work, the most likely cause is incorrectly installed dependencies. The message such as `could not load: libcsfml-graphics.so` does not necessarily mean that the library was not found; maybe CSFML just doesn't work (possibly because SFML is missing). So first make sure that you can run the following C program:
 
 ```c
 #include <SFML/Window.h>
