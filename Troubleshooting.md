@@ -18,6 +18,6 @@ int main() {
     return 0;
 }
 ```
-Compile with `gcc -lcsfml-window -lcsfml-system main.c` or same with `clang`
+Compile with `gcc -lcsfml-window -lcsfml-system main.c` or same with `clang`.
 
-One of the typical problems is incomatible versions of SFML and CSFML. CSFML lags behind with updates, so you may need to get an older matching version of SFML.
+One of the typical problems is incompatible versions of SFML and CSFML. CSFML lags behind with updates, so you may need to get an older matching version of SFML.
