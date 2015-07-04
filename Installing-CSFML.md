@@ -8,8 +8,6 @@ If you don't want to install the libraries globally, you will need the following
 ```bash
 #!/bin/bash
 
-cd $(dirname $0)
-
 SFML_LIB=$(realpath "path/to/SFML/lib")
 CSFML_LIB=$(realpath "path/to/CSFML/lib")
 
