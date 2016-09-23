@@ -22,4 +22,4 @@ Use it like: `./run.sh program.nim`
 Windows
 -------
 
-**Untested.** [Download CSFML](http://www.sfml-dev.org/download/csfml/) and put the DLLs in the folder with the executable. You probably don't need to also download SFML.
+[Download CSFML](http://www.sfml-dev.org/download/csfml/) and put the DLLs in the folder with the executable.
